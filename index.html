@@ -1,0 +1,51 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discernement RDC | Checklist Biblique Anti-Dérives</title><meta name="description" content="App de poche pour identifier les dérives sectaires et l'Évangile de la prospérité. Vérifiez les sermons par la Bible, hors-ligne."><meta name="keywords" content="discernement, rdc, évangile de la prospérité, sectes, bible, kimbanguisme, églises de réveil, bérénicien, offrande"><link rel="canonical" href="https://danymumbere.github.io/discernement-rdc/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Discernement RDC | Checklist Biblique Anti-Dérives"><meta property="og:description" content="App de poche pour identifier les dérives sectaires et l'Évangile de la prospérité. Vérifiez les sermons par la Bible, hors-ligne."><meta property="og:url" content="https://danymumbere.github.io/discernement-rdc/"><meta property="og:image" content="https://danymumbere.github.io/discernement-rdc/og.svg"><meta property="og:image:alt" content="Discernement RDC | Checklist Biblique Anti-Dérives"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Discernement RDC | Checklist Biblique Anti-Dérives"><meta name="twitter:description" content="App de poche pour identifier les dérives sectaires et l'Évangile de la prospérité. Vérifiez les sermons par la Bible, hors-ligne."><meta name="twitter:image" content="https://danymumbere.github.io/discernement-rdc/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Discernement RDC | Checklist Biblique Anti-Dérives","description":"App de poche pour identifier les dérives sectaires et l'Évangile de la prospérité. Vérifiez les sermons par la Bible, hors-ligne.","url":"https://danymumbere.github.io/discernement-rdc/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body>
+  <h1>Discernement RDC</h1>
+  <p class="subtitle">Vérification biblique &amp; esprit critique au Congo</p>
+
+<main class="app-main">
+  <section id="section-accueil" class="app-section active" data-feature="offline-pwa-storage">
+    <div class="card">
+      <h2>Bienvenue, Bérénicien !</h2>
+      <p>Examinez les Écritures chaque jour pour voir si ce qu'on vous enseigne est exact (Actes 17:11).</p>
+      <button id="btn-start-audit" class="primary-btn">Lancer un audit rapide (3 min)</button>
+    </div>
+  </section>
+  <section id="section-checklist" class="app-section" data-feature="checklist-secte">
+    <h2>Audits &amp; Checklists</h2>
+    <select id="select-audit-type" data-feature="checklist-prosperite">
+      <option value="secte">Checklist Anti-Piège Spirituel</option>
+      <option value="prosperite">Détection de l'Évangile de la Prospérité</option>
+    </select>
+    <div id="checklist-container"></div>
+    <button id="btn-submit-audit" class="primary-btn">Calculer le niveau de vigilance</button>
+    <div id="audit-result-box" data-feature="berenicien-mode"></div>
+  </section>
+  <section id="section-doute" class="app-section" data-feature="culpabilite-guide">
+    <h2>Gérer mon Doute</h2>
+    <input type="text" id="doute-search-input" placeholder="Rechercher un motif..." />
+    <div id="doute-content-box" data-feature="berenicien-mode"></div>
+  </section>
+  <section id="section-partage" class="app-section" data-feature="whatsapp-share">
+    <h2>Alerter un Proche</h2>
+    <select id="share-target-select">
+      <option value="famille">Famille</option>
+      <option value="ami">Ami</option>
+      <option value="jeune">Jeune converti</option>
+    </select>
+    <textarea id="whatsapp-preview" rows="6" readonly></textarea>
+    <button id="btn-copy-whatsapp" class="primary-btn">Copier pour WhatsApp</button>
+  </section>
+  <section id="section-historique" class="app-section" data-feature="audit-history">
+    <h2>Historique</h2>
+    <div id="history-list-container"></div>
+    <button id="btn-clear-history" class="danger-btn">Effacer l'historique</button>
+  </section>
+</main>
+<nav class="app-nav">
+  <button id="nav-accueil" class="nav-btn active" data-feature="mobile-navigation">Accueil</button>
+  <button id="nav-checklist" class="nav-btn" data-feature="mobile-navigation">Audits</button>
+  <button id="nav-doute" class="nav-btn" data-feature="mobile-navigation">Doute</button>
+  <button id="nav-partage" class="nav-btn" data-feature="mobile-navigation">Partage</button>
+  <button id="nav-historique" class="nav-btn" data-feature="mobile-navigation">Historique</button>
+</nav>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Discernement%20RDC%20%7C%20Checklist%20Biblique%20Anti-D%C3%A9rives%20https%3A%2F%2Fdanymumbere.github.io%2Fdiscernement-rdc%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fdiscernement-rdc%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
